@@ -1,23 +1,27 @@
+
 ![header](https://capsule-render.vercel.app/api?type=waving&color=EDE2D8&height=150)
 
-
-| ${\bf{\color{#3D382F}Category}}$ | ${\bf{\color{#3D382F}Technologies}}$  |
+| ${\bf{\color{#3D382F}Category}}$ | ${\bf{\color{#3D382F}Technologies}}$ |
 |----------|--------------|
-| ${\text{\color{#3D382F}Programming Languages}}$ | ![Python](https://img.shields.io/badge/Python-EDE2D8?style=flat-square&logo=Python&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Machine Learning and Deep Learning}}$ | ![TensorFlow](https://img.shields.io/badge/TensorFlow-EDE2D8?style=flat-square&logo=TensorFlow&logoColor=3D382F) ![scikit--learn](https://img.shields.io/badge/scikit--learn-EDE2D8?style=flat-square&logo=scikit-learn&logoColor=3D382F) ![PyTorch](https://img.shields.io/badge/PyTorch-EDE2D8?style=flat-square&logo=PyTorch&logoColor=3D382F) ![Keras](https://img.shields.io/badge/Keras-EDE2D8?style=flat-square&logo=Keras&logoColor=3D382F) |
-| ${\text{\color{#3D382F}LLM Framework}}$ | ![Langchain](https://img.shields.io/badge/Langchain-EDE2D8?style=flat-square&logo=Langchain&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Model Hub and NLP Tools}}$ | ![Huggingface](https://img.shields.io/badge/Huggingface-EDE2D8?style=flat-square&logo=Huggingface&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Computer Vision}}$ | ![OpenCV](https://img.shields.io/badge/OpenCV-EDE2D8?style=flat-square&logo=OpenCV&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Data Analysis Tools}}$ | ![Jupyter](https://img.shields.io/badge/Jupyter-EDE2D8?style=flat-square&logo=Jupyter&logoColor=3D382F) ![NumPy](https://img.shields.io/badge/NumPy-EDE2D8?style=flat-square&logo=NumPy&logoColor=3D382F) ![Pandas](https://img.shields.io/badge/Pandas-EDE2D8?style=flat-square&logo=Pandas&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Data Reporting and Documentation}}$ | ![Markdown](https://img.shields.io/badge/Markdown-EDE2D8?style=flat-square&logo=Markdown&logoColor=3D382F) ![LaTeX](https://img.shields.io/badge/LaTeX-EDE2D8?style=flat-square&logo=LaTeX&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Data Visualization and Dashboarding}}$ | ![Streamlit](https://img.shields.io/badge/Streamlit-EDE2D8?style=flat-square&logo=Streamlit&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Web Automation and Crawling}}$ | ![Selenium](https://img.shields.io/badge/Selenium-EDE2D8?style=flat-square&logo=Selenium&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Version Control }}$| ![GitHub](https://img.shields.io/badge/GitHub-EDE2D8?style=flat-square&logo=GitHub&logoColor=3D382F) |
-| ${\text{\color{#3D382F}SQL}}$ | ![MySQL](https://img.shields.io/badge/MySQL-EDE2D8?style=flat-square&logo=MySQL&logoColor=3D382F) ![SQLite](https://img.shields.io/badge/SQLite-EDE2D8?style=flat-square&logo=SQLite&logoColor=3D382F) |
-| ${\text{\color{#3D382F}Project Management}}$ | ![Slack](https://img.shields.io/badge/Slack-EDE2D8?style=flat-square&logo=Slack&logoColor=3D382F) ![Notion](https://img.shields.io/badge/Notion-EDE2D8?style=flat-square&logo=Notion&logoColor=3D382F) ![Google Drive](https://img.shields.io/badge/GoogleDrive-EDE2D8?style=flat-square&logo=googledrive&logoColor=3D382F) |
-
+| ${\text{\color{#3D382F}Programming Languages}}$ | ![Python](https://img.shields.io/badge/Python-EDE2D8?style=flat-square&logo=python&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Machine Learning and Deep Learning}}$ | ![PyTorch](https://img.shields.io/badge/PyTorch-EDE2D8?style=flat-square&logo=pytorch&logoColor=3D382F) ![TensorFlow](https://img.shields.io/badge/TensorFlow-EDE2D8?style=flat-square&logo=tensorflow&logoColor=3D382F) ![scikit-learn](https://img.shields.io/badge/scikit--learn-EDE2D8?style=flat-square&logo=scikit-learn&logoColor=3D382F) ![Keras](https://img.shields.io/badge/Keras-EDE2D8?style=flat-square&logo=keras&logoColor=3D382F) |
+| ${\text{\color{#3D382F}LLM and AI Agent}}$ | ![LangChain](https://img.shields.io/badge/LangChain-EDE2D8?style=flat-square&logo=langchain&logoColor=3D382F) ![LangGraph](https://img.shields.io/badge/LangGraph-EDE2D8?style=flat-square&logo=langgraph&logoColor=3D382F) ![LangSmith](https://img.shields.io/badge/LangSmith-EDE2D8?style=flat-square&logoColor=3D382F) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-EDE2D8?style=flat-square&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Model Optimization and Fine-tuning}}$ | ![AWQ](https://img.shields.io/badge/AWQ-EDE2D8?style=flat-square&logoColor=3D382F) ![QLoRA](https://img.shields.io/badge/QLoRA-EDE2D8?style=flat-square&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Model Hub and NLP Tools}}$ | ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-EDE2D8?style=flat-square&logo=huggingface&logoColor=3D382F) ![NLTK](https://img.shields.io/badge/NLTK-EDE2D8?style=flat-square&logoColor=3D382F) ![Korean Morphological Analysis](https://img.shields.io/badge/Korean%20Morphological%20Analysis-EDE2D8?style=flat-square&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Vector Database}}$ | ![ChromaDB](https://img.shields.io/badge/ChromaDB-EDE2D8?style=flat-square&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Computer Vision}}$ | ![OpenCV](https://img.shields.io/badge/OpenCV-EDE2D8?style=flat-square&logo=opencv&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Data Analysis Tools}}$ | ![Jupyter](https://img.shields.io/badge/Jupyter-EDE2D8?style=flat-square&logo=jupyter&logoColor=3D382F) ![NumPy](https://img.shields.io/badge/NumPy-EDE2D8?style=flat-square&logo=numpy&logoColor=3D382F) ![Pandas](https://img.shields.io/badge/Pandas-EDE2D8?style=flat-square&logo=pandas&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Data Visualization}}$ | ![Matplotlib](https://img.shields.io/badge/Matplotlib-EDE2D8?style=flat-square&logoColor=3D382F) ![Seaborn](https://img.shields.io/badge/Seaborn-EDE2D8?style=flat-square&logoColor=3D382F) ![Plotly](https://img.shields.io/badge/Plotly-EDE2D8?style=flat-square&logo=plotly&logoColor=3D382F) |
+| ${\text{\color{#3D382F}SQL and Database}}$ | ![MySQL](https://img.shields.io/badge/MySQL-EDE2D8?style=flat-square&logo=mysql&logoColor=3D382F) ![SQLite](https://img.shields.io/badge/SQLite-EDE2D8?style=flat-square&logo=sqlite&logoColor=3D382F) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-EDE2D8?style=flat-square&logo=sqlalchemy&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Web Automation and Crawling}}$ | ![Selenium](https://img.shields.io/badge/Selenium-EDE2D8?style=flat-square&logo=selenium&logoColor=3D382F) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-EDE2D8?style=flat-square&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Frontend and Dashboarding}}$ | ![Streamlit](https://img.shields.io/badge/Streamlit-EDE2D8?style=flat-square&logo=streamlit&logoColor=3D382F) ![HTML5](https://img.shields.io/badge/HTML5-EDE2D8?style=flat-square&logo=html5&logoColor=3D382F) ![CSS3](https://img.shields.io/badge/CSS3-EDE2D8?style=flat-square&logo=css&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Backend and API}}$ | ![FastAPI](https://img.shields.io/badge/FastAPI-EDE2D8?style=flat-square&logo=fastapi&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Cloud and Infrastructure}}$ | ![AWS](https://img.shields.io/badge/AWS-EDE2D8?style=flat-square&logoColor=3D382F) ![Docker](https://img.shields.io/badge/Docker-EDE2D8?style=flat-square&logo=docker&logoColor=3D382F) ![WSL](https://img.shields.io/badge/WSL-EDE2D8?style=flat-square&logo=linux&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Workflow Automation}}$ | ![n8n](https://img.shields.io/badge/n8n-EDE2D8?style=flat-square&logo=n8n&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Data Reporting and Documentation}}$ | ![Markdown](https://img.shields.io/badge/Markdown-EDE2D8?style=flat-square&logo=markdown&logoColor=3D382F) ![LaTeX](https://img.shields.io/badge/LaTeX-EDE2D8?style=flat-square&logo=latex&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Version Control}}$ | ![GitHub](https://img.shields.io/badge/GitHub-EDE2D8?style=flat-square&logo=github&logoColor=3D382F) |
+| ${\text{\color{#3D382F}Project Management}}$ | ![Slack](https://img.shields.io/badge/Slack-EDE2D8?style=flat-square&logo=slack&logoColor=3D382F) ![Notion](https://img.shields.io/badge/Notion-EDE2D8?style=flat-square&logo=notion&logoColor=3D382F) ![Google Drive](https://img.shields.io/badge/GoogleDrive-EDE2D8?style=flat-square&logo=googledrive&logoColor=3D382F) |
 
 ![YaBBiOn's GitHub stats](https://github-readme-stats.vercel.app/api?username=YaBBiOn&show_icons=true&title_color=3D382F&text_color=3D382F&icon_color=EFC8AA)
-
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=EDE2D8&height=150&section=footer)
